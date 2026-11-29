@@ -1,18 +1,30 @@
 # Hi 👋
 
-I'm **Ligrade**, a meticulous **vibe coder** passionate about macOS applications, SwiftUI and tools that simplify everyday life.
+I'm **Ligrade**, a **meticulous vibe coder** passionate about macOS applications, SwiftUI and tools that simplify everyday life.
 
 ### 🎮 Featured projects
 
-#### [SA-Controller](https://github.com/Ligrade/SA-Controller)
+#### [AppleMusicRCP](https://github.com/Ligrade/AppleMusicRCP)
 
-An Android controller project for playing **GTA: San Andreas** on **Android TV**, with support for physical Bluetooth/USB controllers and a customizable tactile overlay.
+A remote-control project for Apple Music.
 
-**Technologies:** Java · Android · Android TV
+**Technologies:** Apple Music · macOS
+
+#### [CleanMyDev](https://github.com/Ligrade/CleanMyDev)
+
+A disk cleaner for Mac developers that finds caches, dependencies, worktrees and AI-tool data, helping reclaim space without breaking projects.
+
+**Technologies:** Swift · SwiftUI · macOS
+
+#### [Hot-plus](https://github.com/Ligrade/hot-plus)
+
+A macOS menu bar app that displays your Mac's temperature, thermal pressure, and CPU, GPU and RAM usage.
+
+**Technologies:** Swift · macOS
 
 #### [MusicTrad](https://github.com/Ligrade/MusicTrad)
 
-A macOS menu bar application that translates into French the lyrics of the song currently playing in the Music app.
+A macOS menu bar app that fetches synced lyrics for the song playing in Apple Music and translates them line by line.
 
 **Technologies:** Swift · SwiftUI · macOS
 
@@ -39,7 +51,7 @@ A macOS menu bar application that translates into French the lyrics of the song 
 ## 🔗 Links
 
 - GitHub: [@Ligrade](https://github.com/Ligrade)
-- Projects: [SA-Controller](https://github.com/Ligrade/SA-Controller) · [MusicTrad](https://github.com/Ligrade/MusicTrad)
+- Projects: [AppleMusicRCP](https://github.com/Ligrade/AppleMusicRCP) · [CleanMyDev](https://github.com/Ligrade/CleanMyDev) · [Hot-plus](https://github.com/Ligrade/hot-plus) · [MusicTrad](https://github.com/Ligrade/MusicTrad)
 - Discord: `ligrade`
 - X: [@EdarrrBourse](https://x.com/EdarrrBourse)
 
